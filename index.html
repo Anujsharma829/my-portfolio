@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Meta -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Portfolio website for a B.Tech CSE (AI) student showcasing skills, projects, education, and contact." />
+
+  <title>Anuj | B.Tech CSE (AI) Portfolio</title>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- You can change fonts here -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Montserrat:wght@600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#home" class="logo" aria-label="Home">Anuj<span class="logo-accent">Sharma</span></a>
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link btn-nav">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="section hero">
+    <div class="container hero-content">
+      <div class="hero-text fade-in">
+        <h1 class="hero-title">Hi, I’m <span class="highlight">Anuj</span></h1>
+        <p class="hero-role">B.Tech CSE (Artificial Intelligence) Student</p>
+        <p class="hero-desc">
+          I explore AI, ML, and modern web development to build human-centered, reliable solutions.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+        </div>
+      </div>
+
+      <!-- One main picture (placeholder) -->
+      <div class="hero-photo card">
+        <img src="https://image2url.com/images/1764609816021-007e0c9e-f99f-4575-8bd8-48523ec77fb2.jpg" alt="Student profile photo" />
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About me</h2>
+      <p class="section-subtitle">Curious mind. Practical builder. Lifelong learner.</p>
+
+      <div class="about-grid">
+        <div class="about-card card slide-up">
+          <p>
+            I’m a B.Tech CSE (AI) student focused on turning complex problems into simple, usable
+            systems. I enjoy data-driven thinking, model building, and crafting delightful web experiences.
+          </p>
+          <ul class="about-list">
+            <li><strong>Focus:</strong> AI/ML, Web Apps, Data Engineering</li>
+            <li><strong>Values:</strong> Clarity, reliability, accessibility</li>
+            <li><strong>Goal:</strong> Build impactful products that scale</li>
+          </ul>
+        </div>
+
+        <div class="about-card card slide-up delay-1">
+          <h3 class="mini-title">What I work with</h3>
+          <div class="chip-row">
+            <span class="chip">Python</span>
+            <span class="chip">TensorFlow</span>
+            <span class="chip">Scikit-Learn</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">HTML/CSS</span>
+            <span class="chip">Git</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="section alt">
+    <div class="container">
+      <h2 class="section-title">Education</h2>
+      <p class="section-subtitle">B.Tech in Computer Science — Artificial Intelligence</p>
+
+      <div class="edu-row">
+        <article class="edu-card card slide-up">
+          <h3 class="edu-title">B.Tech CSE (AI)</h3>
+          <p class="edu-meta">University / College Name • Year</p>
+          <ul class="edu-points">
+            <li>Core: Data Structures, Algorithms, DBMS, OS</li>
+            <li>AI/ML: Supervised learning, NLP, CV, MLOps basics</li>
+            <li>Projects: Model building, web deployment, analytics</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills (2D cards with hover + entry animation) -->
+  <section id="skills" class="section">
+    <div class="container">
+      <h2 class="section-title">Skills</h2>
+      <p class="section-subtitle">2D cards with smooth hover transitions and animated progress.</p>
+
+      <div class="cards-grid">
+        <article class="skill-card card slide-up">
+          <div class="card-top">
+            <h3 class="card-title">Artificial Intelligence</h3>
+          </div>
+          <p class="card-desc">Model design, evaluation, deployment.</p>
+          <div class="progress">
+            <span class="bar" style="--p:85%"></span>
+          </div>
+        </article>
+
+        <article class="skill-card card slide-up delay-1">
+          <div class="card-top">
+            <h3 class="card-title">Machine Learning</h3>
+          </div>
+          <p class="card-desc">Feature engineering, pipelines, metrics.</p>
+          <div class="progress">
+            <span class="bar" style="--p:80%"></span>
+          </div>
+        </article>
+
+        <article class="skill-card card slide-up delay-2">
+          <div class="card-top">
+            <h3 class="card-title">Python</h3>
+          </div>
+          <p class="card-desc">Data, APIs, scripting, notebooks.</p>
+          <div class="progress">
+            <span class="bar" style="--p:90%"></span>
+          </div>
+        </article>
+
+        <article class="skill-card card slide-up delay-3">
+          <div class="card-top">
+            <h3 class="card-title">Web Development</h3>
+          </div>
+          <p class="card-desc">Responsive UI, accessibility, interactivity.</p>
+          <div class="progress">
+            <span class="bar" style="--p:75%"></span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section alt">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <p class="section-subtitle">Hii i am Anuj Sharma. it is my project.show this </p>
+
+      <div class="cards-grid projects-grid">
+        <article class="project-card card slide-up">
+          <div class="project-media"></div>
+          <div class="project-body">
+            <h3 class="card-title">AI Chat Assistant</h3>
+            <p class="card-desc">Context-aware assistant with NLP and prompt design.</p>
+            <div class="tag-row">
+              <span class="tag">Python</span><span class="tag">java</span><span class="tag">Web</span>
+            </div>
+            <div class="card-actions">
+              <a href="#" class="btn btn-small btn-primary">Demo</a>
+              <a href="#" class="btn btn-small btn-ghost">Repo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card card slide-up delay-1">
+          <div class="project-media"></div>
+          <div class="project-body">
+            <h3 class="card-title">ML Pipeline</h3>
+            <p class="card-desc">Training, evaluation, and deployment workflow.</p>
+            <div class="tag-row">
+              <span class="tag">Scikit-Learn</span><span class="tag">Docker</span><span class="tag">Python</span>
+            </div>
+            <div class="card-actions">
+              <a href="#" class="btn btn-small btn-primary">Demo</a>
+              <a href="#" class="btn btn-small btn-ghost">Repo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card card slide-up delay-2">
+          <div class="project-media"></div>
+          <div class="project-body">
+            <h3 class="card-title">Vision Classifier</h3>
+            <p class="card-desc">CNN-based image classification with augmentation.</p>
+            <div class="tag-row">
+              <span class="tag">TensorFlow</span><span class="tag">CNN</span><span class="tag">Python</span>
+            </div>
+            <div class="card-actions">
+              <a href="#" class="btn btn-small btn-primary">Demo</a>
+              <a href="#" class="btn btn-small btn-ghost">Repo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card card slide-up delay-3">
+          <div class="project-media"></div>
+          <div class="project-body">
+            <h3 class="card-title">Data Dashboard</h3>
+            <p class="card-desc">Responsive charts and metrics visualization.</p>
+            <div class="tag-row">
+              <span class="tag">JS</span><span class="tag">Charts</span><span class="tag">Web</span>
+            </div>
+            <div class="card-actions">
+              <a href="#" class="btn btn-small btn-primary">Live</a>
+              <a href="#" class="btn btn-small btn-ghost">Repo</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="container contact-container">
+      <h2 class="section-title">Contact</h2>
+      <p class="section-subtitle">Let’s build something meaningful.</p>
+
+      <div class="contact-grid">
+        <form class="contact-form card slide-up" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" required />
+            <small class="error-msg" aria-live="polite"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+            <small class="error-msg" aria-live="polite"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell me about your idea..." required></textarea>
+            <small class="error-msg" aria-live="polite"></small>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Send message</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="socials card slide-up delay-1">
+          <a class="social-link" href="#" aria-label="GitHub">GitHub</a>
+          <a class="social-link" href="#" aria-label="LinkedIn">LinkedIn</a>
+          <a class="social-link" href="#" aria-label="Twitter">Twitter</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <p>© <span id="year"></span> Anuj — B.Tech CSE (AI). All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="service.js"></script>
+</body>
+</html>
